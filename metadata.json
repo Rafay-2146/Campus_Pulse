@@ -1,0 +1,6 @@
+{
+  "name": "CampusPulse",
+  "description": "Campus issue management platform with explainable classification, priority scoring, duplicate detection, and coordinator progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
